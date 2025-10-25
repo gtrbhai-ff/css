@@ -1,0 +1,54 @@
+/* h1{
+    font-family: 'Times New Roman', Times, serif;
+    color:red;
+}
+p{
+    color:rgb(207, 27, 168);
+    font-size:10px;
+    background-color: black;
+
+}
+button{
+    background-color:rgb(36, 33, 177) ;
+    color:rgb(223, 23, 23);
+
+}
+
+body{
+    background-color: black;
+} */
+
+
+/* *{
+    color:red;
+} */
+
+/* #h{
+    color:rebeccapurple;
+} */
+
+/* .c{
+    color:red;
+} */
+
+/* p{
+    color:firebrick;
+} */
+
+
+/* h1,p{
+    color: hotpink;
+} */
+
+*{
+    text-align:center;
+    text-decoration: line-through red dotted
+    -+;
+    /* font-weight: 100px */
+    font-family: cursive;
+    /* 96px = 1 inch 
+    16em = 1 px */
+    font-size: 30px;
+    line-height: 30px;
+    text-transform:lowercase;
+}
